@@ -6,7 +6,7 @@ My personal site
 
 The site deploys as static files to S3. No server or browser JavaScript is
 required. Eleventy copies the legacy `public/` directory verbatim into
-`dist/` and generates Markdown pages from `content/` (where content is drafted from 2026 onwards).
+`dist/` and generates Markdown pages from `content/`.
 
 ## Local development
 
