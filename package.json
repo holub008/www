@@ -4,9 +4,14 @@
   "private": true,
   "description": "Karl Holub's personal site",
   "scripts": {
-    "start": "node server/index.js"
+    "build": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\" && eleventy",
+    "start": "eleventy --serve --port=8080",
+    "serve": "npm run build && node server/index.js"
   },
   "dependencies": {
     "express": "^4.16.3"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
   }
 }
