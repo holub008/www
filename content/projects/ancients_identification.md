@@ -169,12 +169,14 @@ fewer parameters for baked-in knowledge.
 3. Most denomination prediction issues for Sol seem to be largely attributable to having no sense of scale (drachm vs tetradrachm misclassifications).
 
 Overall GPT 6.1 Sol looks to be 90-95% reliable for this task out of the box, with no supplemental materials. Very admirable!
+Dealers and auction houses certainly couldn't use a system with this level of reliability; as such, this would only be viable for exploratoration and augmentation.
 
 ## Future
 
 To become a tool I rely on, some further testing and information exposure is needed. In order of interest, extensions to implement:
 
-1. I'd love to build a proper benchmark for this problem with 100s or 1000s of examples spanning a larger diversity of empires and coin conditions.
+1. Performance would likely massively improve if we exposed tool calls to query standard numismatic references (e.g. Sellwood for Parthians, Sear for Byzantines). Baked-in knowledge, especially for rare examples, is insufficient for consistently accurate identification.
+It also makes attribution to a specification catalogue number possible.
+2. I'd love to build a proper benchmark for this problem with 100s or 1000s of examples spanning a larger diversity of empires and coin conditions.
 My dataset focused on VF+ coin condition and most notably omitted Roman & Greek coinage.
-2. How would performance change if we exposed tool calls to query standard numismatic references? e.g. Sellwood for Parthians, Sear for Byzantines
 3. Adding more coin data, namely diameter and mass.
