@@ -5,7 +5,7 @@ permalink: /index.html
 
 I'm Karl. I use this site to host some of my projects and writing.
 
-<img class="landing-image" src="/images/colored_network.jpg" alt="RuleFit">
+<img class="landing-image" src="/images/colored_network.jpg" alt="Network">
 
 ## Directory
 
