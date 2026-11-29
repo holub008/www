@@ -126,9 +126,9 @@ Luna made bad errors on about half of the coins, and many of the misses were sub
 Predicted as an Alexander III Drachm. Wrong empire, era, style, etc. Alex III drachms are distinctive, and this is a bad miss.
 
 ![Parthamaspates](/images/coins/parthamaspates_drachm.jpg)
-*Parthian Empire · Vardanes I · Drachm*
+*Parthian Empire · Parthamaspates · Drachm*
 
-Predicted as a [Khingila Alchon Huns Drachm](https://en.numista.com/150988). While the obverse portrait is similar, most details don't align.
+Predicted as a [Khingila Alchon Huns Drachm](https://en.numista.com/150988). While the obverse portrait is somewhat similar, most details don't align.
 
 #### Sol
 
